@@ -9,9 +9,11 @@ class Solution{
             int a = in.nextInt();
             int b = in.nextInt();
             int n = in.nextInt();
-            System.out.println(a);
-            System.out.println(b);
-            System.out.println(n);
+            for(double j=0;j<n;j++){
+                a+=(int)Math.pow(2,j)*b;
+                System.out.print(a+" ");
+            }
+            System.out.println();
         }
         in.close();
     }
