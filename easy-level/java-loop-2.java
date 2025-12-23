@@ -10,7 +10,7 @@ class Solution{
             int b = in.nextInt();
             int n = in.nextInt();
             for(double j=0;j<n;j++){
-b)                a = a + b                a 
+                a=a +((int)Math.pow(2,j)*b);
                 System.out.print(a+" ");
             }
             System.out.println();
